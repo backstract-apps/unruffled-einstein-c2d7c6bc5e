@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: unruffled-einstein-c2d7c6bc5e-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: unruffled-einstein-c2d7c6bc5e
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
